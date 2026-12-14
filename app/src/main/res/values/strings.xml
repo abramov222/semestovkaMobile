@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IT Вакансии</string>
+
+    <string name="tab_vacancies">Вакансии</string>
+    <string name="tab_favorites">Избранное</string>
+
+    <string name="search_hint">Должность, навык или компания</string>
+    <string name="search_clear">Очистить поиск</string>
+    <string name="filter_remote">Удаленка</string>
+    <string name="filter_with_salary">С зарплатой</string>
+    <string name="filter_grade_any">Любой грейд</string>
+    <string name="filter_sort">Сортировка</string>
+
+    <string name="found_count">Найдено: %1$d</string>
+    <string name="updated_at">Обновлено в %1$s</string>
+    <string name="offline_banner">Нет сети. Показаны сохраненные данные</string>
+    <string name="retry">Повторить</string>
+    <string name="load_more_error">Не удалось загрузить еще. Повторить</string>
+
+    <string name="error_no_connection">Нет подключения к интернету</string>
+    <string name="error_server">Сервер Хабр Карьеры не отвечает</string>
+    <string name="error_bad_response">Не получилось разобрать ответ сервера</string>
+    <string name="error_unknown">Что-то пошло не так</string>
+
+    <string name="empty_search_title">Ничего не найдено</string>
+    <string name="empty_search_text">Попробуйте изменить запрос или убрать фильтры</string>
+    <string name="empty_offline_title">Нет сохраненных вакансий</string>
+    <string name="empty_offline_text">Подключитесь к интернету, чтобы загрузить вакансии</string>
+    <string name="empty_favorites_title">В избранном пусто</string>
+    <string name="empty_favorites_text">Нажмите на звездочку у вакансии, чтобы сохранить ее здесь</string>
+
+    <string name="salary_not_specified">Зарплата не указана</string>
+    <string name="salary_predicted">%1$s (оценка Хабр Карьеры)</string>
+    <string name="remote_work">Можно удаленно</string>
+    <string name="office_work">Офис</string>
+    <string name="rating">Рейтинг %1$s</string>
+
+    <string name="details_title">Вакансия</string>
+    <string name="details_salary">Зарплата</string>
+    <string name="details_conditions">Условия</string>
+    <string name="details_skills">Навыки</string>
+    <string name="details_description">Описание</string>
+    <string name="details_grade">Грейд</string>
+    <string name="details_format">Формат</string>
+    <string name="details_city">Город</string>
+    <string name="details_published">Опубликована</string>
+    <string name="details_valid_through">Актуальна до</string>
+    <string name="details_employment">Занятость</string>
+    <string name="details_no_description">Описание загрузится, когда появится интернет</string>
+    <string name="open_in_browser">Открыть на сайте</string>
+    <string name="share">Поделиться</string>
+    <string name="back">Назад</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+    <string name="removed_from_favorites">Вакансия убрана из избранного</string>
+    <string name="undo">Отменить</string>
+    <string name="source_note">Данные: career.habr.com</string>
+</resources>
